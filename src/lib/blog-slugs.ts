@@ -1,4 +1,7 @@
 export const blogPostSlugs = new Set([
+  'google-november-2026-core-update-what-changed-and-how-to-recover-lost-rankings',
+  'how-to-rank-in-google-ai-overviews-and-chatgpt-in-2027',
+  'seo-audit-checklist-2027-30-issues-hurting-google-rankings',
   'how-to-choose-an-seo-service-provider',
   'what-do-seo-services-include-small-business-buyers-checklist',
   'top-10-free-seo-and-ai-seo-tools-for-better-visibility',

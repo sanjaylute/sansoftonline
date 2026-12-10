@@ -11,7 +11,7 @@ export type BlogPost = {
   image: string;
   imageAlt: string;
   paragraphs: string[];
-  sections?: { heading: string; content: string; links?: { label: string; href: string }[] }[];
+  sections?: { heading: string; content: string; links?: { label: string; href: string }[]; featuredLink?: { label: string; href: string } }[];
   takeaway?: string;
   cta?: { label: string; href: string };
 };
@@ -195,16 +195,16 @@ export const blogPosts: BlogPost[] = [
       'Good SEO reporting should make the next decision easier. The right dashboard brings together search visibility, traffic, technical findings, work completed and business outcomes without burying the reader in a long list of metrics. The best choice depends on your clients, reporting rhythm, data sources and how much implementation work your team needs to track.',
     ],
     sections: [
-      { heading: '1. Google Search Console', content: 'Google Search Console is the core source for organic clicks, impressions, queries and indexed pages. It is often the first place to check whether a page is gaining visibility, losing ground or attracting searches that deserve a stronger answer.' },
-      { heading: '2. Google Analytics', content: 'Google Analytics helps connect search traffic to what visitors do next. Use it to review engaged sessions, enquiries, purchases or other meaningful actions, then explain performance in terms that fit the client’s business goals.' },
-      { heading: '3. Looker Studio', content: 'Looker Studio is useful when you want flexible, shareable reports from sources such as Search Console, Analytics and advertising platforms. It works well for teams that want to tailor the story, layout and level of detail for each client.' },
-      { heading: '4. Semrush', content: 'Semrush combines keyword tracking, competitor research, site audits and reporting tools. It can be a helpful choice when research, ongoing monitoring and client-ready exports need to sit in one broader SEO platform.' },
-      { heading: '5. Ahrefs', content: 'Ahrefs is widely used for backlink research, keyword visibility and competitive analysis. Its reporting is especially useful when authority, referring domains and content opportunities are important parts of the SEO conversation.' },
-      { heading: '6. SE Ranking', content: 'SE Ranking offers rank tracking, website audits, competitor monitoring and reporting features in one platform. It can suit agencies that need a clear operational view without building every report from separate tools.' },
-      { heading: '7. AgencyAnalytics', content: 'AgencyAnalytics is built around client dashboards and reporting. It can bring marketing data sources into branded reports, making it useful when account managers need to communicate progress consistently across many clients.' },
-      { heading: '8. DashThis', content: 'DashThis focuses on straightforward automated marketing reports. It can be useful when the priority is turning recurring channel data into readable monthly updates with less manual formatting.' },
-      { heading: '9. Screaming Frog SEO Spider', content: 'Screaming Frog is a desktop crawler rather than a client dashboard, but it earns a place in the reporting workflow. Its crawl exports make technical issues such as redirects, status codes, metadata gaps and broken links concrete and actionable.' },
-      { heading: '10. Upstrait', content: 'Upstrait is an agency-focused SEO campaign workspace that brings rankings, audits, AI SEO analysis, backlink monitoring, Google Search Console, Google Analytics and reporting into one place. It is useful when your team needs a clear record of work completed, priorities and progress across several websites or clients. Learn more at upstrait.com.' },
+      { heading: '1. Upstrait', content: 'Upstrait is an agency-focused SEO campaign workspace that brings rankings, audits, AI SEO analysis, backlink monitoring, Google Search Console, Google Analytics and reporting into one place. It is useful when your team needs a clear record of work completed, priorities and progress across several websites or clients.', featuredLink: { label: 'Explore Upstrait', href: 'https://www.upstrait.com' } },
+      { heading: '2. Google Search Console', content: 'Google Search Console is the core source for organic clicks, impressions, queries and indexed pages. It is often the first place to check whether a page is gaining visibility, losing ground or attracting searches that deserve a stronger answer.' },
+      { heading: '3. Google Analytics', content: 'Google Analytics helps connect search traffic to what visitors do next. Use it to review engaged sessions, enquiries, purchases or other meaningful actions, then explain performance in terms that fit the client’s business goals.' },
+      { heading: '4. Looker Studio', content: 'Looker Studio is useful when you want flexible, shareable reports from sources such as Search Console, Analytics and advertising platforms. It works well for teams that want to tailor the story, layout and level of detail for each client.' },
+      { heading: '5. Semrush', content: 'Semrush combines keyword tracking, competitor research, site audits and reporting tools. It can be a helpful choice when research, ongoing monitoring and client-ready exports need to sit in one broader SEO platform.' },
+      { heading: '6. Ahrefs', content: 'Ahrefs is widely used for backlink research, keyword visibility and competitive analysis. Its reporting is especially useful when authority, referring domains and content opportunities are important parts of the SEO conversation.' },
+      { heading: '7. SE Ranking', content: 'SE Ranking offers rank tracking, website audits, competitor monitoring and reporting features in one platform. It can suit agencies that need a clear operational view without building every report from separate tools.' },
+      { heading: '8. AgencyAnalytics', content: 'AgencyAnalytics is built around client dashboards and reporting. It can bring marketing data sources into branded reports, making it useful when account managers need to communicate progress consistently across many clients.' },
+      { heading: '9. DashThis', content: 'DashThis focuses on straightforward automated marketing reports. It can be useful when the priority is turning recurring channel data into readable monthly updates with less manual formatting.' },
+      { heading: '10. Screaming Frog SEO Spider', content: 'Screaming Frog is a desktop crawler rather than a client dashboard, but it earns a place in the reporting workflow. Its crawl exports make technical issues such as redirects, status codes, metadata gaps and broken links concrete and actionable.' },
       { heading: 'Choose a reporting workflow your team can sustain', content: 'Do not measure every available number. Start with the outcomes your client cares about, use Search Console and Analytics as trusted foundations, then add auditing, rankings and backlink data where they help explain a decision. A useful report shows what changed, why it matters and what will happen next.' },
     ],
   },

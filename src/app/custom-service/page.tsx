@@ -14,7 +14,7 @@ export default function CustomServicePage() {
   return <main className="package-page">
     <section className="package-hero"><div className="package-wrap package-hero-grid">
       <div><span className="package-kicker"><i/>CUSTOM SERVICE PAYMENT</span><h1>A scope made<br/><em>for your business.</em></h1><p>Use this secure checkout when our team has agreed a custom service, deliverable or project payment with you. Enter the confirmed amount and include a short note so we can match your payment to the right work.</p><a className="package-hero-link" href="#payment">Make a secure payment <ArrowDown size={17}/></a></div>
-      <aside className="package-hero-note"><span>FLEXIBLE, SECURE PAYMENT</span><strong>Pay for the work<br/>you agreed.</strong><p>Your service details stay with the payment record, helping our team start the right next step without delay.</p><div><ShieldCheck size={18}/><b>Razorpay and PayPal accepted.</b></div></aside>
+      <aside className="package-hero-note"><span>FLEXIBLE, SECURE PAYMENT</span><strong>Pay for the work<br/>you agreed.</strong><p>Your service details stay with the payment record, helping our team start the right next step without delay.</p><div><ShieldCheck size={18}/><b>Payment options shown for your billing country.</b></div></aside>
     </div></section>
 
     <section className="package-plans" id="payment"><div className="package-wrap custom-service-layout">

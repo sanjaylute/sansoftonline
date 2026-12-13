@@ -8,6 +8,7 @@ Route::get('/health', fn () => response()->json(['status' => 'ok', 'service' => 
 Route::post('/contact', [LeadController::class, 'contact'])->middleware('throttle:10,1');
 Route::post('/quotes', [LeadController::class, 'quote'])->middleware('throttle:10,1');
 Route::get('/payments/config', [PackagePaymentController::class, 'config']);
+Route::post('/payments/quote', [PackagePaymentController::class, 'quote'])->middleware('throttle:20,1');
 Route::post('/payments/razorpay/order', [PackagePaymentController::class, 'razorpayOrder'])->middleware('throttle:10,1');
 Route::post('/payments/razorpay/verify', [PackagePaymentController::class, 'verifyRazorpay'])->middleware('throttle:20,1');
 Route::post('/payments/paypal/order', [PackagePaymentController::class, 'paypalOrder'])->middleware('throttle:10,1');
